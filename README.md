@@ -42,3 +42,19 @@ Bir fotoğraf eklemek için ilgili bloğu şununla değiştirin:
 ### İletişim bilgileri
 `index.html` içindeki `#iletisim` bölümünde e-posta (`atolye@example.com`),
 telefon ve sosyal medya bağlantılarını kendi bilgilerinizle güncelleyin.
+
+## Sürümleme ve yayın
+
+Footer'da güncel sürüm gösterilir (`v1.0.1` gibi). Bir değişiklik yaptıktan
+sonra sürümü yükseltip GitHub'a göndermek için:
+
+```powershell
+.\release.ps1                 # yama: v1.0.1 -> v1.0.2
+.\release.ps1 -Part minor     # minor: v1.0.2 -> v1.1.0
+.\release.ps1 -Part major     # major: v1.1.0 -> v2.0.0
+.\release.ps1 -Message "Renkler güncellendi"   # özel commit mesajı
+```
+
+Script; footer'daki sürümü otomatik artırır, commit'ler ve push eder.
+Site **GitHub Pages** üzerinde yayında:
+**https://dr-asimow.github.io/atolye-murekkep/** (push'tan birkaç dakika sonra güncellenir).
