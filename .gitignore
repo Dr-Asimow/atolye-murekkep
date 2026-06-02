@@ -1,0 +1,9 @@
+# Yerel araç/önizleme dosyaları
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Bağımlılıklar (gerekmiyor ama güvenlik için)
+node_modules/
